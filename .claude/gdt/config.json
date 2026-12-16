@@ -1,0 +1,7 @@
+{
+  "schema": "frogbox.gdt.config/2",
+  "enabled": true,
+  "public_name": "The Lost Girl",
+  "project_id": "p-86fa8fb038",
+  "tracker_repo": "crosenlund79/GameDevTracker"
+}
